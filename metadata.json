@@ -1,0 +1,6 @@
+{
+  "name": "El Mago — Flake Flooring & Pressure Washing",
+  "description": "Garage flake flooring and residential & commercial pressure washing in Las Vegas, Nevada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

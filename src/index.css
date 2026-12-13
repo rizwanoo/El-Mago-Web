@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Barlow', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+:root {
+  --mago-charcoal: #101216;
+  --mago-charcoal-deep: #0b0d10;
+  --mago-blue: #167bff;
+  --mago-violet: #813cda;
+  --mago-silver: #b9c2cc;
+  --mago-magenta: #eb28a2;
+  --mago-orange: #ff873c;
+  --mago-yellow: #f7d827;
+  --mago-cyan: #35d5e8;
+  --mago-ice: #f5f7fa;
+  --mago-cool: #e9edf2;
+  --mago-white: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  background-color: var(--mago-charcoal);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: clip;
+  color: var(--mago-white);
+  background-color: var(--mago-charcoal);
+}
+
+.font-display {
+  font-family: 'Barlow', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.font-body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.mago-spectrum-line {
+  background: linear-gradient(
+    90deg,
+    #35d5e8 0%,
+    #167bff 22%,
+    #813cda 46%,
+    #eb28a2 70%,
+    #ff873c 86%,
+    #f7d827 100%
+  );
+}
+
+.mago-spectrum-text {
+  background: linear-gradient(
+    92deg,
+    #35d5e8 0%,
+    #167bff 28%,
+    #eb28a2 68%,
+    #f7d827 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Borderless CTA underline & hover mechanics */
+.mago-cta-line {
+  transform-origin: left center;
+  transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.group:hover .mago-cta-line,
+.group:focus-visible .mago-cta-line {
+  transform: scaleX(1.06);
+}
+
+.mago-cta-arrow {
+  transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.group:hover .mago-cta-arrow,
+.group:focus-visible .mago-cta-arrow {
+  transform: translateX(6px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .mago-cta-line,
+  .mago-cta-arrow {
+    transition: none !important;
+  }
+}

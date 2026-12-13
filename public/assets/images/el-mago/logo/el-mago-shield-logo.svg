@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="El Mago Flake Flooring & Pressure Washing Emblem">
+  <defs>
+    <linearGradient id="magoRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#35D5E8"/>
+      <stop offset="22%" stop-color="#167BFF"/>
+      <stop offset="46%" stop-color="#813CDA"/>
+      <stop offset="68%" stop-color="#EB28A2"/>
+      <stop offset="86%" stop-color="#FF873C"/>
+      <stop offset="100%" stop-color="#F7D827"/>
+    </linearGradient>
+    <linearGradient id="magoShieldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A1E26"/>
+      <stop offset="100%" stop-color="#0B0D11"/>
+    </linearGradient>
+    <linearGradient id="magoTextGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#E9EDF2"/>
+      <stop offset="100%" stop-color="#B9C2CC"/>
+    </linearGradient>
+    <linearGradient id="magoAccentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#167BFF"/>
+      <stop offset="35%" stop-color="#813CDA"/>
+      <stop offset="68%" stop-color="#EB28A2"/>
+      <stop offset="100%" stop-color="#F7D827"/>
+    </linearGradient>
+    <clipPath id="shieldClip">
+      <path d="M120 28 L194 52 V122 C194 166 158 198 120 212 C82 198 46 166 46 122 V52 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Dark Disc -->
+  <circle cx="120" cy="120" r="114" fill="#101216"/>
+
+  <!-- Signature Multicolour Circular Outline -->
+  <circle cx="120" cy="120" r="108" fill="none" stroke="url(#magoRingGrad)" stroke-width="6.5"/>
+  <circle cx="120" cy="120" r="101" fill="none" stroke="#232833" stroke-width="1.5"/>
+
+  <!-- Inner Shield Emblem -->
+  <path d="M120 28 L194 52 V122 C194 166 158 198 120 212 C82 198 46 166 46 122 V52 Z"
+        fill="url(#magoShieldGrad)" stroke="url(#magoRingGrad)" stroke-width="3"/>
+
+  <!-- Garage Architectural Framing Inside Shield -->
+  <g clip-path="url(#shieldClip)">
+    <!-- Garage Roof Gable -->
+    <path d="M52 84 L120 46 L188 84" fill="none" stroke="#35D5E8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+    <!-- Garage Roll-up Door Slats -->
+    <rect x="64" y="84" width="112" height="4" fill="#167BFF" opacity="0.35"/>
+    <rect x="64" y="92" width="112" height="2" fill="#813CDA" opacity="0.3"/>
+    <!-- Perspective Flake Floor Grid at Bottom of Shield -->
+    <polygon points="48,170 192,170 202,216 38,216" fill="#161A22"/>
+    <line x1="88" y1="170" x2="64" y2="212" stroke="#167BFF" stroke-width="1" opacity="0.45"/>
+    <line x1="120" y1="170" x2="120" y2="212" stroke="#35D5E8" stroke-width="1" opacity="0.45"/>
+    <line x1="152" y1="170" x2="176" y2="212" stroke="#EB28A2" stroke-width="1" opacity="0.45"/>
+    <!-- Subtle Decorative Flake Specks -->
+    <circle cx="94" cy="184" r="1.4" fill="#F7D827" opacity="0.85"/>
+    <circle cx="136" cy="180" r="1.3" fill="#35D5E8" opacity="0.85"/>
+    <circle cx="110" cy="193" r="1.5" fill="#EB28A2" opacity="0.85"/>
+    <circle cx="148" cy="192" r="1.2" fill="#FF873C" opacity="0.85"/>
+    <circle cx="80" cy="196" r="1.2" fill="#B9C2CC" opacity="0.75"/>
+  </g>
+
+  <!-- Primary Wordmark -->
+  <text x="120" y="128" text-anchor="middle" fill="url(#magoTextGrad)"
+        font-family="'Barlow', 'Arial Black', sans-serif" font-weight="900" font-size="33" letter-spacing="1.5">
+    EL MAGO
+  </text>
+
+  <!-- Spectrum Accent Rule -->
+  <rect x="64" y="135" width="112" height="3.2" rx="1.6" fill="url(#magoAccentBar)"/>
+
+  <!-- Service Sub-branding -->
+  <text x="120" y="151" text-anchor="middle" fill="#35D5E8"
+        font-family="'Barlow', 'Inter', sans-serif" font-weight="800" font-size="11.2" letter-spacing="2.2">
+    FLAKE FLOORING
+  </text>
+  <text x="120" y="164" text-anchor="middle" fill="#B9C2CC"
+        font-family="'Inter', sans-serif" font-weight="700" font-size="6.4" letter-spacing="1.15">
+    GARAGE · COMMERCIAL · RESIDENTIAL
+  </text>
+  <text x="120" y="177" text-anchor="middle" fill="#F7D827"
+        font-family="'Inter', sans-serif" font-weight="700" font-size="6.5" letter-spacing="1.5">
+    LAS VEGAS, NV
+  </text>
+</svg>
