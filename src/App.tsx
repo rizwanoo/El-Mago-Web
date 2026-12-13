@@ -1,5 +1,5 @@
 import React, {useCallback, useEffect, useState} from 'react';
-import type {AppRoute} from './data/brandMedia';
+import type {AppRoute} from './config/brandMedia';
 import {Footer} from './components/Footer';
 import {Navbar} from './components/Navbar';
 import {FlakeFlooringPage} from './pages/FlakeFlooringPage';

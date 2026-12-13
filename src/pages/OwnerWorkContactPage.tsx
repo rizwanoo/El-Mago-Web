@@ -1,6 +1,6 @@
 import React, {useEffect, useMemo, useState} from 'react';
 import {CheckCircle2, Copy, ExternalLink, Instagram, Trash2, Upload} from 'lucide-react';
-import {BRAND_PROFILE, MEDIA_ASSETS, type AppRoute, type MediaAsset} from '../data/brandMedia';
+import {BRAND_PROFILE, MEDIA_ASSETS, type AppRoute, type MediaAsset} from '../config/brandMedia';
 import {useGsapScrollAnimations} from '../hooks/useGsapScrollAnimations';
 import {BorderlessCta} from '../components/BorderlessCta';
 import {EditorialImage} from '../components/EditorialImage';
@@ -202,6 +202,27 @@ export const OwnerWorkContactPage: React.FC<OwnerWorkContactPageProps> = () => {
         },
         body,
       });
+
+      const contentType = resp.headers.get('content-type') || '';
+      if (!contentType.includes('application/json')) {
+        const summaryText = [
+          `El Mago Free Estimate Request`,
+          `Name: ${fullName.trim()}`,
+          `Phone: ${phone.trim()}`,
+          `Email: ${email.trim()}`,
+          `Location: ${projectLocation.trim()}`,
+          `Service: ${serviceRequired} (${propertyType})`,
+          `Details: ${projectDescription.trim()}`,
+        ].join('\n');
+        setSubmissionResult({
+          referenceId: 'DIRECT-DM',
+          deliveryMode: 'recorded_awaiting_dm',
+          message:
+            'This hosting environment does not run the Node backend relay. Copy your prepared project summary below and send it directly to @el_mago_lv on Instagram for a free estimate.',
+          summaryText,
+        });
+        return;
+      }
 
       const payload = (await resp.json()) as {
         ok: boolean;
