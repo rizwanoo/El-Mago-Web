@@ -1,6 +1,6 @@
 import React from 'react';
 import {Instagram} from 'lucide-react';
-import {BRAND_LOGO, BRAND_PROFILE, type AppRoute} from '../data/brandMedia';
+import {BRAND_LOGO, BRAND_PROFILE, type AppRoute} from '../config/brandMedia';
 import {BorderlessCta} from './BorderlessCta';
 
 interface FooterProps {

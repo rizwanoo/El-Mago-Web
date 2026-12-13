@@ -1,5 +1,5 @@
 import React from 'react';
-import {BRAND_PROFILE, MEDIA_ASSETS, type AppRoute} from '../data/brandMedia';
+import {BRAND_PROFILE, MEDIA_ASSETS, type AppRoute} from '../config/brandMedia';
 import {useGsapScrollAnimations} from '../hooks/useGsapScrollAnimations';
 import {BeforeAfterReveal} from '../components/BeforeAfterReveal';
 import {BorderlessCta} from '../components/BorderlessCta';

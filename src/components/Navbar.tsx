@@ -1,6 +1,6 @@
 import React, {useEffect, useRef, useState} from 'react';
 import {ChevronDown, Menu, X} from 'lucide-react';
-import {BRAND_LOGO, type AppRoute} from '../data/brandMedia';
+import {BRAND_LOGO, type AppRoute} from '../config/brandMedia';
 import {BorderlessCta} from './BorderlessCta';
 
 interface NavbarProps {

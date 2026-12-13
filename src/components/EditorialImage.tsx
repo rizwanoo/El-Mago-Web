@@ -1,6 +1,6 @@
 import React, {useState} from 'react';
 import {ExternalLink} from 'lucide-react';
-import type {MediaAsset} from '../data/brandMedia';
+import type {MediaAsset} from '../config/brandMedia';
 
 interface EditorialImageProps {
   asset: MediaAsset;
